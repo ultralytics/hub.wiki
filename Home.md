@@ -31,7 +31,7 @@ Run YOLO seamlessly in any verified environment, fully equipped with dependencie
 - **Amazon** Sagemaker. See [Amazon Sagemaker Quickstart Guide](https://docs.ultralytics.com/integrations/amazon-sagemaker/)
 - **Docker Image**. See [Docker Quickstart Guide](https://docs.ultralytics.com/guides/docker-quickstart/) <a href="https://hub.docker.com/r/ultralytics/ultralytics"><img src="https://img.shields.io/docker/pulls/ultralytics/ultralytics?logo=docker" alt="Ultralytics Docker Pulls"></a>
 
-## Status ✅
+## Status
 
 <a href="https://github.com/ultralytics/ultralytics/actions/workflows/ci.yaml?query=event%3Aschedule"><img src="https://github.com/ultralytics/ultralytics/actions/workflows/ci.yaml/badge.svg" alt="Ultralytics CI"></a>
 
