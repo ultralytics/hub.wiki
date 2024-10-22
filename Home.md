@@ -31,19 +31,11 @@ Run YOLO seamlessly in any verified environment, fully equipped with dependencie
 - **Amazon** Sagemaker. See [Amazon Sagemaker Quickstart Guide](https://docs.ultralytics.com/integrations/amazon-sagemaker/)
 - **Docker Image**. See [Docker Quickstart Guide](https://docs.ultralytics.com/guides/docker-quickstart/) <a href="https://hub.docker.com/r/ultralytics/ultralytics"><img src="https://img.shields.io/docker/pulls/ultralytics/ultralytics?logo=docker" alt="Ultralytics Docker Pulls"></a>
 
-Here’s an updated, timeless, and engaging version of the **Status** section with some emojis for liveliness:
-
----
-
 ## Status ✅
 
 <a href="https://github.com/ultralytics/ultralytics/actions/workflows/ci.yaml?query=event%3Aschedule"><img src="https://github.com/ultralytics/ultralytics/actions/workflows/ci.yaml/badge.svg" alt="Ultralytics CI"></a>
 
 When this badge is **green**, all [Ultralytics CI](https://github.com/ultralytics/ultralytics/actions/workflows/ci.yaml?query=event%3Aschedule) tests are passing! Our CI process runs tests on macOS, Windows, and Ubuntu every 24 hours and on every commit. These tests ensure the seamless performance of YOLO's [Modes](https://docs.ultralytics.com/modes/) and [Tasks](https://docs.ultralytics.com/tasks/) across various environments, so you can always count on YOLO to deliver top-notch results. 🔧
-
----
-
-This version adds a bit more energy while keeping it informative and professional!
 
 <br>
 <div align="center">
